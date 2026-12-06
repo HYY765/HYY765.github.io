@@ -12,7 +12,8 @@ I am a senior student in the Physics Department of UIUC. My current research int
 
 ## Reading Project on Holography:
 [The very first glance on RT, FLM, and EW.pdf](<./The_very_first_glance_on_RT__FLM__and_EW.pdf>)
-[Minimax Geometry and Morse-Type Topology of Competing RT Surfaces in AdS_3](<./>)
+
+[Research Report: Minimax Geometry and Morse-Type Topology of Competing RT Surfaces in $AdS_3$](<./Alvin_Yang_Research_Report.pdf>)
 
 ## Some notes:
 Sometimes when I have some ideas, I will study it and write notes and I will not forget them. The notes below may cultivated by I want to reinterpret something in the textbook, or some experiences I met when applying knowledge and trying to formalize it.
