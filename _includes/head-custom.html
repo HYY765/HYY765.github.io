@@ -5,5 +5,10 @@ window.MathJax = {
     displayMath: [['$$', '$$'], ['\\[', '\\]']]
   }
 };
+(function () {
+  var script = document.createElement('script');
+  script.src = 'https://jsdelivr.net' + '/npm/mathjax@3/es5/tex-mml-chtml.js';
+  script.async = true;
+  document.head.appendChild(script);
+})();
 </script>
-<script id="MathJax-script" async src="https://jsdelivr.net"></script>
