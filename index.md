@@ -10,7 +10,8 @@ I am a senior student in the Physics Department of UIUC. My current research int
 ## Summer Research on Dark Matter Phenomenology
 * **[Research Notes](summer_research.md)**
 
-## Reading Project on Holography:
+## Reading Project on Holography, it finally becomes a research project:
+
 [The very first glance on RT, FLM, and EW.pdf](<./The_very_first_glance_on_RT__FLM__and_EW.pdf>)
 
 [Research Report: Minimax Geometry and Morse-Type Topology of Competing RT Surfaces in AdS<sub>3</sub>](<./Alvin_Yang_Research_Report.pdf>)
