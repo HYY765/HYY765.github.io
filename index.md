@@ -1,3 +1,13 @@
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+  }
+};
+</script>
+<script id="MathJax-script" async src="https://jsdelivr.net"></script>
+
 # Welcome to my academic homepage！
 My name is **Alvin Yang**.
 I am a senior student in the Physics Department of UIUC. My current research interest is Theoretical High Energy Physics. Quantum Field theory and Quantum Gravity.
