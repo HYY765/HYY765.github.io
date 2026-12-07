@@ -44,9 +44,7 @@ The former parts of each review are before reading the whole paper, the latter p
 [Paper Review: Strings from Almost Nothing--C.Cheung et.al](Paper_Review__Strings_from_Almost_Nothing_C__Cheung_et_al.pdf)
 
 [Paper Review: Black Holes Decohere Quantum Superposition--D.Danielson,G.Satishchandran &_R.Wald](Paper_Review__Paper_Review__Black_Holes_Decohere_Quantum_Superpositions_____D__Danielson__G__Satishchandran__and_R__Wald.pdf)
-
-
-
+<!-- Google tag (gtag.js) --
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NE4JZL2Y90"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
