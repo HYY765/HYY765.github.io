@@ -20,6 +20,8 @@
 
 [Final Report](<./26_Summer_Research_Final_Report.pdf>)
 
+This report documents my research as of the end of summer 2026. Subsequent analysis clarified that the published transfer cross section was derived for distinguishable particles, while the viscosity cross section recovers its asymptotic scaling for the identical-particle processes studied, up to numerical prefactors. Some normalization factors and interpretations in the original report require revision.
+
 
 Acknowledgement: Thank Tanner for his advice and discussion.
 
