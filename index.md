@@ -18,7 +18,7 @@ I am a senior student in the Physics Department of UIUC. My current research int
 ## Some notes:
 Sometimes when I have some ideas, I will study it and write notes and I will not forget them. The notes below may cultivated by I want to reinterpret something in the textbook, or some experiences I met when applying knowledge and trying to formalize it.
 
-[Real and Fake singularities in spacetime](./Schwarzschild_EF_notes_EN_criteria.pdf)
+[Real and Fake singularities in spacetime (when learning GR)](./Schwarzschild_EF_notes_EN_criteria.pdf)
 
 [Classical Analysis of the 'Distortion' Phenomenon in Retard Potentials (when learning Griffiths's E&M)](./经典推迟场论-2.pdf)
 
